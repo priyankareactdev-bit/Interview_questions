@@ -1,0 +1,159 @@
+Understanding DOM
+
+What is DOM or DOM API?
+
+What is a DOM Tree?
+
+What do you mean by DOM Manipulation?
+
+
+
+What is the difference between window & document object ?
+
+What is the difference between window and document ?
+
+What is DOM [Document Object Model] or DOM API ?
+
+What is BOM [Browser Object Model] ?
+
+Explain the difference between DOM and BOM ?
+
+Which is the global object in browser ?
+
+How will we check the width and height of window ?
+
+How will you get hostname or value typed in address bar ?
+
+
+
+How will you handle timer based events ?
+
+Explain the difference between setTimeout() and setInterval() ?
+
+Why can’t we write document.setTimeout() or document.setInterval() ?
+
+How can you stop a timer ?
+
+How will you create a digital clock ?
+
+
+
+What is event bubbling and event capturing ?
+
+Which is the default propagation path ?
+
+How can you stop the event propagation ?
+
+How can you change the default propagation path ?
+
+How can you get the reference of element on which event is fired ?
+
+Practical question :- What will be the output of code & why ?
+
+
+
+What is Event Delegation ?
+
+How event bubbling or capturing is useful in the practical programming world ?
+
+Which property can be used to check the element type on which the event is triggered ?
+
+How can you get value of the element which raised the event ?
+
+
+
+How can you navigate through DOM ?
+
+What is a node in DOM tree? Explain different types of nodes?
+
+How can you access next same level element for a given node element?
+
+What is the difference between childeNodes and children property?
+
+How can you check whether an element has child nodes or not?
+
+What is the purpose of DOM navigation?
+
+What will be the output of below given statement - element.lastChild.nextSibling
+
+
+
+getElementBy<id,tags,class & name>()
+
+Can you use document.getElementById() & element.getElementById() ?
+
+What does the getElementsByTagName() return ?
+
+What is the difference between getElementsByClassName() & getElementsByName() ?
+
+
+
+querySelector() & querySelectorAll()
+
+Explain the difference between querySelector() & querySelectorAll()
+
+How can you search elements using pseudo classes?
+
+Between getElementBy methods and querySelector methods which is better to use?
+
+
+
+Event Basics
+
+Explain various ways to configure an event with HTML elements.
+
+Explain syntax of addEventListener() method.
+
+What is an event object?
+
+
+
+MouseEvent
+
+How will you disable right click on an element?
+
+How can you check whether a special key is pressed or not while an event is generated?
+
+How do you check mouse button value while an event is generated?
+
+For ctrl key and cmd on mac - how will you right the condition to check the key press.
+
+
+
+ClientX/Y Vs. PageX/Y Vs. ScreenX/Y - Coordinates
+
+Explain the difference between clientX/Y and pageX/Y.
+
+Explain the difference between clientX/Y and screenX/Y.
+
+
+
+Keyboard Events
+
+How can you check if control and Z is pressed or not?
+
+What does event.code return ?
+
+Explain the difference between event.code and event.key ?
+
+
+
+Input Element Events
+
+What is the difference between onblur and onchange event?
+
+How will you handle events of checkbox and radio buttons [onchange/click]?
+
+Differentiate onkeypress/onkeyup and oninput event.
+
+Which event you prefer with select [i.e. drop down list]?
+
+How will you get the text value of selected item from a select element i.e. a drop down list?
+
+
+
+oncut,oncopy & onpaste events
+
+Explain about cut,copy and paste events.
+
+How can you stop an event of cut, copy or paste for an element?

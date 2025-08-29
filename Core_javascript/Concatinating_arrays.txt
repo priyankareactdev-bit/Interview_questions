@@ -1,0 +1,15 @@
+Concatinating_arrays:
+
+
+write a function which can cancatinate two arrays
+
+const concatenateArrays = (array1, array2) => [...array1, ...array2];
+
+console.log(concatenateArrays([1, 2, 3], [4, 5, 6])); // Output: [1, 2, 3, 4, 5, 6]
+
+
+
+
+const concatatearrays=(arra1,array2)=>arra1.concat(array2);
+
+console.log(concatatearrays([1,2,3],[4,5,6]));

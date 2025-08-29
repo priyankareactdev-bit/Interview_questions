@@ -1,0 +1,121 @@
+What is object literal?
+
+Can you have dynamic keys with object literal?
+
+How can you add read-only properties to an object?
+
+What is property value short hand with object literal?
+
+What will be the output of this code
+
+let obj={a:'First'};
+
+let obj1 = obj;
+
+obj1.a="Second";
+
+console.log(obj.a);
+
+Explain the reason why?
+
+
+
+How can we create a clone or separate copy of an object literal?
+
+
+
+What is “this” object?
+
+What will be the output of this code if you run in the browser and why?
+function test(){
+
+     console.log(this);
+
+}
+
+test();
+
+
+
+What is the context of “this” inside arrow function? Or what will be the output of this code
+let obj={
+
+      test:()=>{
+
+         console.log(this);
+
+       }
+
+}
+
+obj.test();
+
+
+
+What is the purpose of call, apply and bind()?
+
+What is the difference between call, apply and bind()?
+
+What will be the output of this code? Or can you assign value to “this” object with assignment operator i.e. “=”?
+
+const obj={
+
+       a:6
+
+}
+
+function test(){
+
+       this=obj;
+
+}
+
+test();
+
+
+
+Class,Class expression, static members.
+
+How can you create a class?
+
+When does constructor() called?
+
+Can we have dynamic property or method names in a class?
+
+What is a class expression?
+
+What are static members in a class? What is the purpose of defining them as static?
+
+How can you call another static method from a class?
+
+
+
+Inheritance,Subclassing and Extending built-in class
+
+How can you inherit a class?
+
+What is subclassing?
+
+What is the purpose of super keyword?
+
+How will you override a method?
+
+How can you extend a built-in class?
+
+
+
+Destructuring Object Literal
+
+Explain a practical scenario of object literal destructuring ?
+
+Explain the output of this code
+
+const { a=90, b } = { };
+
+console.log(a,b);
+
+
+
+Class Accessors - getter & setter methods
+
+What is a getter or setter method?

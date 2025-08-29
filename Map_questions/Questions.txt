@@ -1,0 +1,29 @@
+Map
+
+What are the advantages of using Map over objects?
+
+How will you iterate through Map ?
+
+Can you assign key/values with this syntax ? Explain the reason for the answer - map[‘key’]=value
+
+How can you convert simple objects to Map?
+
+How can you convert a Map into simple objects?
+
+How will you remove an item or all items from Map?
+
+Set
+
+What is the difference between Map and Set?
+
+How will you remove specific values from Set?
+
+What will entries() method with Set will return?
+
+
+
+WeakMap & WeakSet
+
+Explain diff. Between Map and WeakMap
+
+Explain diff. Btn Set and WeakSet.

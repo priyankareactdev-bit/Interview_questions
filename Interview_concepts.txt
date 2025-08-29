@@ -1,0 +1,12 @@
+memorization
+shallow vs deep
+
+how we save webpage
+
+authentication schemas
+
+redux one-how to clear 100 reducers
+
+how to send data through router to component
+
+spa

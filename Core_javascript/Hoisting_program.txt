@@ -1,0 +1,19 @@
+Hoisting :
+
+
+console.log(foo);
+foo = 1;
+
+
+console.log(foo);
+var foo = 2;
+
+
+
+foo = 3;
+console.log(foo);
+var foo;
+
+
+
+Hoisting is a concept in JavaScript where variable and function declarations are moved to the top of their containing scope during the compilation phase, before the code is actually executed. 

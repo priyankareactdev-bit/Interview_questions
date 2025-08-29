@@ -1,0 +1,67 @@
+String basics, [UTF -16] - \u - unicode
+
+Explain various ways to declare a string variable
+
+How will you deal with unicode characters?
+
+Show the syntax to display long unicode characters.
+
+
+
+ES6 Template Literal (String)
+
+What is a template literal?
+
+How will you display a value or an expression inside template string?
+
+What is the advantage of using template string?
+
+
+
+“.length” property and search methods
+
+Explain the indexOf() and lastIndexOf() method with syntax.
+
+What is the difference between search() and indexOf() method?
+
+What will be the output of the below given code? Explain with reason.
+
+let str="This is a test";
+
+console.log(str.indexOf("is",5));
+
+console.log(str.lastIndexOf("is",1));
+
+
+
+“.length” property and search methods
+
+What will be the output of below code
+
+let str=”Hello World”
+
+console.log(str.slice(-5,-2));
+
+
+
+What is the difference between substr() and substring()?
+
+What will be the output of the below given code? Explain with reason.
+
+let str="This is a test";
+
+console.log(str.substring(-5));
+
+
+
+What will be the output of the below given code? Explain with reason.
+
+let str="This is a test";
+
+console.log(str.substring(3,3));
+
+
+
+Explain the output of below code
+
+console.log(str.charAt());

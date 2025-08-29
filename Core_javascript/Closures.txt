@@ -1,0 +1,40 @@
+Closures Functionality :
+
+
+create a counter function which have increment and getcount functionality
+
+
+
+const privatecounter = () => {
+    let counter = 0;
+    return {
+        increment: (value = 1) => {
+            counter += value;
+        },
+        getcount: () => {
+            return counter;
+        },
+    };
+};
+
+const counters = privatecounter();
+console.log(counters.getcount());  // Output: 0
+counters.increment();
+console.log(counters.getcount());  // Output: 1
+
+
+
+A closure is a fundamental concept in JavaScript, and it occurs when a function is defined within another function 
+and retains access to the variables and scope of its outer (enclosing) function, even after the outer function has finished executing.
+
+
+
+const privatesecret = () => {
+    const secret = "foo";
+    return () => secret;
+};
+
+const getsecret = privatesecret();
+console.log(getsecret());
+To summarize, the line return () => secret; creates a closure by defining an arrow function that "closes over" the secret variable. 
+This allows the returned function to remember and access the secret value even though it's executed in a different scope 

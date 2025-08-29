@@ -1,0 +1,53 @@
+Explain what is a web component and how can you create it?
+
+
+
+Problem without shadow DOM
+
+Shadow DOM to the rescue
+
+
+
+What is shadow DOM? Explain the need for it.
+
+How do you add a component to a shadow DOM?
+
+
+
+HTML <template> - Must know for web components
+
+What is the purpose of the <template> tag?
+
+
+
+Creating component template
+
+Dynamic Data with Custom Attributes
+
+Life cycle callbacks
+
+
+
+Changing Attribute on Event
+
+What is the observerdAttributes() method’s functionality?
+
+When will the attributeChangedCallback() method be invoked?
+
+How can you improve rendering with the help of attributeChangedCallback()?
+
+
+
+Deleting Component - disconnectedCallback()
+
+Explain the purpose of disconnectedCallback() life cycle method.
+
+
+
+Setter method - the right approach
+
+The slot element
+
+What is light DOM?
+
+How can you manage or display the content placed inside the custom HTML element?

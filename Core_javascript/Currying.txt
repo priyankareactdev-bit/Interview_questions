@@ -1,0 +1,29 @@
+Currying :
+
+
+function multiply(a) {
+    return function(b) {
+        return a * b;
+    };
+}
+
+
+const multiply=(num1)=>{
+    return (num2)=>{
+        return num1*num2;
+    }
+}
+
+const multiply=(num1)=>(num2)=>num1*num2;
+
+
+const multiplyBy2 = multiply(2);
+console.log(multiplyBy2(3)); // Output: 6 (2 * 3)
+
+const multiplyBy5 = multiply(5);
+console.log(multiplyBy5(4)); // Output: 20 (5 * 4)
+
+Currying is a functional programming technique in JavaScript where a function that takes multiple arguments is transformed into a series 
+of functions that each take a single argument. It allows you to break down a function that operates on multiple arguments into a sequence of functions, 
+each of which takes one argument and returns another function until the final result is achieved. 
+Currying can make your code more modular and easier to reuse.

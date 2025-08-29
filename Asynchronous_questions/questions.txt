@@ -1,0 +1,164 @@
+What is a callback function ?
+
+What is an Asynchronous process?
+
+What is the meaning of callback hell or pyramid of doom?
+
+
+
+What is a Promise ?
+
+How will you configure a process which should be executed at the end of promise resolve or reject ?
+
+What is chaining the promise? Explain the syntax.
+
+
+
+What will be the output of the given code?
+
+const pr = new Promise((resolve,reject)=>{
+
+resolve("Over");
+
+setTimeout(()=>{
+
+resolve("Again");
+
+},2000)
+
+})
+
+
+
+pr.then((msg)=>{
+
+console.log(msg);
+
+return pr;
+
+}).then((msg)=>{
+
+console.log(msg);
+
+})
+
+
+
+What is the status of promise by default?
+
+What will be the status of promise when resolved or rejected?
+
+
+
+Explain Promise.all() Vs. Promise.allSettled() Vs. Promise.race()?
+
+What will be the output if the iterable is not a promise inside all() method arguments,e.g as shown below where “p2” is not a promise?
+
+const p1 = new Promise((resolve,reject)=>{
+
+setTimeout(()=>{
+
+resolve("Promise1");
+
+},2000)
+
+})
+
+const p2 = "Normal string";
+
+const p3 = new Promise((resolve,reject)=>{
+
+setTimeout(()=>{
+
+resolve("Promise3");
+
+},2000)
+
+})
+
+
+
+Promise.all([p1, p2,p3]).then((prMsgs) => {
+
+console.log(prMsgs);
+
+}).catch((err)=>{
+
+console.log(err);
+
+})
+
+
+
+How will you handle rejected multiple promises in the most efficient way?
+
+Explain the purpose of Promise.race() method.
+
+What will be the output of empty iterable if given as a parameter inside the race() method as shown in this code ?
+
+const obj = Promise.race([]);
+
+console.log(obj);
+
+
+
+setTimeout(()=>{
+
+console.log(obj);
+
+},2000);
+
+
+
+Explain functionality of async/await ?
+
+Can you write await without async?
+
+Do you need to return a promise from an async function?
+
+Can you have an async IIFE?
+
+Which is the best way to handle errors with await?
+
+Explain the syntax of Promise.all() with async/await?
+
+
+
+AJAX & XMLHTTPRequest (XHR)
+
+What is AJAX?
+
+How will you set a timeout with an XHR request?
+
+How can you set the data format for response?
+
+Explain “readyState” property of XHR.
+
+Explain the “onreadystatechange” event.
+
+How can you force the XHR request to stop the execution?
+
+When is the “load” method called?
+
+How will you set HTTP headers? Explain the sequence.
+
+Explain different ways of getting response header values?
+
+
+
+Fetch API
+
+Explain the fetch API functionality.
+
+How will you make a DELETE request with fetch API?
+
+
+
+Async Iterators/Generators [Symbol.asyncIterator]
+
+What is Symbol.asyncIterator?
+
+Can we use spread operator with async iterator e.g. [...obj]?
+
+How will you handle the async iterator using generator function syntax?
+

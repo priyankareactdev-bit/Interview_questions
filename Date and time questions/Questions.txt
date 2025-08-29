@@ -1,0 +1,77 @@
+Explain different ways of creating date/time object.
+
+
+
+What will be the output of the below code
+
+const dt = new Date(2020,08,23);
+
+console.log(dt);
+
+Explain reason - why is it showing Sep instead of August
+
+
+
+Explain various formats of ISO standard followed by JS
+
+Year - YYYY
+
+Month - MM
+
+`YYYY-MM-DDTHH:mm:ss.sssZ`
+
+
+
+Date Methods
+
+Get Character month .
+
+let dt = new Date();
+
+let arrMonths = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+console.log(arrMonths[dt.getMonth()]);
+
+
+
+Find the date before 50 days of the given date.
+
+let dt = new Date();
+
+dt.setDate(dt.getDate() - 50);
+
+console.log( dt);
+
+
+
+What will be the output if you add 35 as date in Date() constructor e.g.
+
+let dt = new Date(2020,07,35);
+
+console.log( dt);
+
+[Autocorrection in the date, even if it is leap year, february, it will take care of all such validations as well]
+
+
+
+Time Methods
+
+Calculate the date diff. In days
+
+let dt = new Date(2020,7,25);
+
+let dt1 = new Date(2020,7,23);
+
+let n = dt.getTime()-dt1.getTime();
+
+
+
+n=(n/1000)/3600;
+
+
+
+console.log(n);
+
+
+
+How can you change hours or minutes in time?

@@ -1,0 +1,42 @@
+Adding Elements to the array :
+
+
+write  a function which gets an array and an element and returns a array with this element at end
+
+
+const arraytoadd=(array,element)=>{
+   return [...array,element];
+    //array.push(element);
+    //return array;
+}
+
+
+console.log(arraytoadd([1,2,3],4));
+
+
+
+
+function addElementToEnd(array, element) {
+    return [...array, element];
+}
+
+const originalArray = [1, 2, 3];
+const elementToAdd = 4;
+
+const newArray = addElementToEnd(originalArray, elementToAdd);
+console.log(newArray); // Output: [1, 2, 3, 4]
+
+
+
+ JavaScript, an array is a data structure that can hold multiple values.
+ 
+ Each value within an array is referred to as an "element," and each element is associated with an index, starting from 0 for the first element.
+ 
+ 
+ array methods (push, pop, unshift, shift) are commonly used for adding and removing elements from arrays in JavaScript.
+ 
+ 
+ Adding elements to the end of the array - push
+ Removing the last element from the array - pop
+ Adding elements to the beginning of the array - unshift
+ Removing the first element from the array - shift

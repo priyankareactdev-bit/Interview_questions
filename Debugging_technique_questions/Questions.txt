@@ -1,0 +1,73 @@
+Introduction to debugging & Developer Tool
+
+Explain debugging & run-time v/s design-time errors
+
+What is a developer tool?
+
+
+
+Understanding Developer Tool
+
+What is a responsive web design(RWD)?
+
+What is a breakpoint & How do you place it?
+
+
+
+Debugging Pane : Watch, Call Stack & Scope
+
+How does the watch tool help in debugging?
+
+What is stack trace?
+
+
+
+Debugging Pane : Code navigation
+
+How to navigate through code while debugging?
+
+
+
+Event Listener Breakpoints
+
+What are event listeners?
+
+
+
+Conditional & Programmatic breakpoints
+
+How does the programmatic breakpoint work?
+
+How to place a conditional breakpoint?
+
+
+
+What are DOM breakpoints?
+
+How do the DOM breakpoints work?
+
+
+
+XHR/fetch breakpoints
+
+How does XHR/Fetch breakpoints work?
+
+
+
+Exception Breakpoints
+
+How to debug the code with exceptions?
+
+
+
+The "console" Object Methods
+
+Explain different console object methods
+
+
+
+console.time() & related methods
+
+What does the console.time() method do?
+
+How to check the current execution time?

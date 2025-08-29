@@ -1,0 +1,10 @@
+.shallow comparision is faster than deep comparision.
+shallow comparision  is typically involves comparing the references, not the actual content.
+.shallow compare wont work for nested data correctly.
+
+
+deep comparision :
+
+Deep comparison checks if two variables or objects have the same content/values, even if they are in different memory locations.
+
+.deep compare work correctly for nested data

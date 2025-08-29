@@ -1,0 +1,147 @@
+Explain array & traversal in array ?
+
+What is the difference between for...in and for...of ?
+
+What will be the output of the below code ?
+
+=>
+
+let arr = ["ES5","ES6","ES7","ES8"];
+
+arr.forEach(function(element,index){
+
+  console.log(element,index);
+
+  if (index==2){
+
+      break;
+
+  }
+
+})
+
+What will be the output of below statements ?
+
+=>
+
+let arr=[7,9,0];
+
+console.log(arr[arr.length]);
+
+
+
+Add, Remove, Insert, Replace elements in array ?
+
+What is the difference between push() and unshift() method?
+
+What is the difference between pop() and shift()?
+
+How can you insert an element at a given position?
+
+How can you remove a specific element?
+
+What does splice() return?
+
+If there is no element removed then what will splice() method return?
+
+let arr=["One","Two","Three","Four","Five"];
+
+console.log(arr.splice(2,0,"New"));
+
+
+
+How do you perform search in array ?
+
+What is the difference between find() and filter() method?
+
+If there is no value to return, what will findIndex() return?
+
+What is the difference between indexOf() and includes() method?
+
+How will you search multiple values in an array?
+
+What will be the output of this code?
+
+let arr=["One","Two","Three","Four","Five"];
+
+console.log(arr.lastIndexOf("Abcd"));
+
+
+
+What is the use of map() method ?
+
+Find the length of each element in a new array.
+
+Find the square root of every element and store it in a new array.
+
+
+
+There is an array called products as shown here
+
+let products=[
+
+     {pCode:1,pName:"Apple"},
+
+     {pCode:2,pName:"Banana"},
+
+     {pCode:3,pName:"Grapes"},
+
+     {pCode:4,pName:"Oranges"}
+
+]
+
+Get all product names (i.e pNames) in a new array
+
+
+
+How to flatten a 2D array ?
+
+How will you flatten an array i.e e.g converting a 2 dimensional array into single dimension ?
+
+Get sum of a key field of an object literal & Then find total salary of employees
+
+const employees=[
+
+       {eNo:1001,salary:3000},
+
+       {eNo:1002,salary:2200},
+
+       {eNo:1003,salary:3400},
+
+       {eNo:1004,salary:6000}
+
+]
+
+Find avg value of all elements of an array?
+
+Find the sum or product of all elements?
+
+What is the difference between reduce() and reduceRight()?
+
+
+
+How can you sort an array ?
+
+What will be the output in case an array has “undefined” while sorting the values ?
+
+How will sort an object literal ?
+
+How will you sort a numeric array?
+
+Sort all values of the array in descending order.
+
+
+
+Explain Array destructuring ?
+
+What is the destructuring assignment?
+
+Swap values using destructuring
+
+What will be the output of this code?
+
+let [a,b,c] = [5,,7];
+
+console.log(a,b,c);
+
+How will you set a default value while destructuring an array?
